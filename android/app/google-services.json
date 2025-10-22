@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "487472041188",
+    "project_id": "oceanops-5dcab",
+    "storage_bucket": "oceanops-5dcab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487472041188:android:a9cc2e1f83bcff0ca070f1",
+        "android_client_info": {
+          "package_name": "com.nwas.oceanops"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcqZTijMmrJiDuc40czP3sJGT2XOU8ucc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
